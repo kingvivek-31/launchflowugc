@@ -2,7 +2,7 @@
    LaunchFlow — Vanilla JavaScript
    Handles: scroll progress bar, scroll-triggered reveal animations,
    sticky header elevation, mobile nav toggle, portfolio creator filters,
-   lazy video loading, and smooth FAQ accordions.
+   and smooth FAQ accordions.
    ========================================================================== */
 
 document.documentElement.classList.add("js-enabled");
@@ -12,7 +12,6 @@ document.addEventListener("DOMContentLoaded", function () {
   initScrollReveals();
   initMobileNav();
   initPortfolioFilters();
-  initLazyVideos();
   initFaqAccordion();
 });
 
@@ -167,46 +166,7 @@ function initPortfolioFilters() {
 }
 
 /* --------------------------------------------------------------------------
-   5. Lazy-load Portfolio Videos via IntersectionObserver
-   -------------------------------------------------------------------------- */
-function initLazyVideos() {
-  var lazyVideos = document.querySelectorAll("video[data-lazy-video]");
-  if (!lazyVideos.length) return;
-
-  function loadVideo(video) {
-    if (video.dataset.loaded === "true") return;
-    var sources = video.querySelectorAll("source[data-src]");
-    sources.forEach(function (source) {
-      source.src = source.getAttribute("data-src");
-      source.removeAttribute("data-src");
-    });
-    video.load();
-    video.dataset.loaded = "true";
-  }
-
-  if ("IntersectionObserver" in window) {
-    var observer = new IntersectionObserver(
-      function (entries, obs) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            loadVideo(entry.target);
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { rootMargin: "220px 0px" }
-    );
-
-    lazyVideos.forEach(function (video) {
-      observer.observe(video);
-    });
-  } else {
-    lazyVideos.forEach(loadVideo);
-  }
-}
-
-/* --------------------------------------------------------------------------
-   6. Smooth Accessible FAQ Accordion
+   5. Smooth Accessible FAQ Accordion
    -------------------------------------------------------------------------- */
 function initFaqAccordion() {
   var triggers = document.querySelectorAll("[data-faq-trigger]");

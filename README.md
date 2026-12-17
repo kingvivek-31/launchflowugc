@@ -31,15 +31,14 @@ launchflow-site/
 
 Search the folder for `TODO:` in your editor (VS Code: `Ctrl+Shift+F` / `Cmd+Shift+F`) to find every spot that needs your real details:
 
-1. **WhatsApp number**: Replace `91XXXXXXXXXX` and `+91 XXXXX XXXXX` across all 5 HTML files with your 10-digit Indian mobile number (keep the `91` country code).
-2. **Email & Instagram**: Replace `hello@launchflow-placeholder.in` and `@launchflow_placeholder` in the footer of all 5 HTML files and in `terms.html`.
-3. **Domain URL for Open Graph tags**: After deploying, replace `https://yourdomain.com` in the `<meta property="og:...">` tags across all 5 HTML files.
-4. **Founder & Creator Photos**:
+1. **Contact details**: The phone, email, Instagram, and address are configured in the footer of every page and in the Terms contact details. Keep these locations in sync if you update them.
+2. **Domain URL for Open Graph tags**: After deploying, replace `https://yourdomain.com` in the `<meta property="og:...">` tags across all 5 HTML files.
+3. **Founder & Creator Photos**:
    - Replace `images/founder-placeholder.jpg` with a real photo of Vivek (`4:5` portrait works best).
    - Replace `images/creator-1-avatar.jpg`, `creator-2-avatar.jpg`, and `creator-3-avatar.jpg` with square creator portraits.
    - Replace `images/og-placeholder.jpg` (`1200x630`) and `images/favicon.svg` if you have a custom logo mark.
-5. **Creator Names, Handles & Descriptions**: Update the placeholder names (`Creator 1`, `Creator 2`, `Creator 3`) and Instagram URLs in `index.html`, `portfolio.html`, and `about.html`.
-6. **Terms & Conditions (`terms.html`)**:
+4. **Creator Names, Handles & Descriptions**: Update the placeholder names (`Creator 1`, `Creator 2`, `Creator 3`) and Instagram URLs in `index.html`, `portfolio.html`, and `about.html`.
+5. **Terms & Conditions (`terms.html`)**:
    - Have a qualified Indian lawyer review the draft before going live.
    - Replace `[date]`, accepted payment methods, cancellation/refund rules, jurisdiction city, and contact address.
 

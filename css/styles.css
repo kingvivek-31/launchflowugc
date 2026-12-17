@@ -28,8 +28,8 @@
   --accent-border: #d5caff;
 
   /* Typography */
-  --font-heading: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* Layout & Spacing */
   --container-max: 1140px;
@@ -1526,6 +1526,17 @@ p:last-child {
   .video-poster-img,
   .faq-panel-wrap {
     transition: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .marquee-band {
+    display: none;
+  }
+
+  .studio-card,
+  .pulse-dot::after {
+    animation: none;
   }
 }
 

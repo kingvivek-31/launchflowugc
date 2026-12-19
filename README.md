@@ -44,10 +44,10 @@ Search the folder for `TODO:` in your editor (VS Code: `Ctrl+Shift+F` / `Cmd+Shi
 
 ## 2. How to Add or Replace Portfolio Videos
 
-1. Export vertical clips as **MP4 (H.264/AAC)** in **9:16** aspect ratio. For this mobile-first portfolio, use around `540x960`, keep each file under **5 MB**, and place MP4 metadata at the start (`faststart`) for quicker playback.
+1. Export vertical clips as **MP4 (H.264/AAC)** in **9:16** aspect ratio, around `540x960`, and use MP4 fast-start for quicker playback.
 2. Save a matching 9:16 JPG thumbnail in `images/` (e.g., `images/poster-creator1-1.jpg`).
-3. Drop the `.mp4` files into `videos/` using the existing filenames—or add a new `<article class="video-card">` inside the portfolio's `.video-grid`.
-4. Keep `preload="none"` on portfolio videos so the browser waits for the visitor to press play. For consistently fast playback on weak mobile connections while preserving higher quality, host videos on a service with adaptive streaming (such as Mux, Cloudinary, or Bunny Stream) instead of serving large MP4s directly.
+3. Keep the existing filenames in `videos/` and use `<video preload="none">` inside cards in the portfolio's `.video-grid`. The browser waits to fetch video data until playback starts.
+4. For very slow mobile connections, host videos on a service with adaptive streaming to switch quality based on the viewer's bandwidth.
 
 ## 3. How to Deploy (Drag-and-Drop, Zero Build Step)
 

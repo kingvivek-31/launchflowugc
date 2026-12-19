@@ -7,15 +7,17 @@ A fast, mobile-first, multi-page static website for **LaunchFlow**, built with p
 ```text
 launchflow-site/
 ├── index.html          # Home page
-├── portfolio.html      # Filterable creator video portfolio
+├── portfolio.html      # UGC video portfolio
 ├── pricing.html        # Starter Pack, add-ons, monthly plans & FAQ accordion
 ├── about.html          # Founder story, approach & creator roster
 ├── terms.html          # Plain-English Terms & Conditions draft
 ├── README.md           # Setup & deployment guide
+├── robots.txt          # Search crawler access and sitemap location
+├── sitemap.xml         # Canonical URLs for search engines
 ├── css/
 │   └── styles.css      # Shared stylesheet across all pages
 ├── js/
-│   └── main.js         # Mobile menu, creator filter tabs, lazy video loader & FAQ
+│   └── main.js         # Scroll effects, mobile menu & FAQ accordion
 ├── images/
 │   ├── favicon.svg
 │   ├── og-placeholder.jpg
@@ -32,7 +34,7 @@ launchflow-site/
 Search the folder for `TODO:` in your editor (VS Code: `Ctrl+Shift+F` / `Cmd+Shift+F`) to find every spot that needs your real details:
 
 1. **Contact details**: The phone, email, Instagram, and address are configured in the footer of every page and in the Terms contact details. Keep these locations in sync if you update them.
-2. **Domain URL for Open Graph tags**: After deploying, replace `https://yourdomain.com` in the `<meta property="og:...">` tags across all 5 HTML files.
+2. **Domain metadata**: Canonical and Open Graph URLs use `https://launchflow.co.in`; keep them, `robots.txt`, and `sitemap.xml` in sync if the domain changes.
 3. **Founder & Creator Photos**:
    - Replace `images/founder-placeholder.jpg` with a real photo of Vivek (`4:5` portrait works best).
    - Replace `images/creator-1-avatar.jpg`, `creator-2-avatar.jpg`, and `creator-3-avatar.jpg` with square creator portraits.
@@ -41,6 +43,8 @@ Search the folder for `TODO:` in your editor (VS Code: `Ctrl+Shift+F` / `Cmd+Shi
 5. **Terms & Conditions (`terms.html`)**:
    - Have a qualified Indian lawyer review the draft before going live.
    - Replace `[date]`, accepted payment methods, cancellation/refund rules, jurisdiction city, and contact address.
+
+Google search results can continue showing previously indexed titles and favicons after a deploy. Submit `https://launchflow.co.in/sitemap.xml` and request re-indexing of the homepage in Google Search Console; Google controls when refreshed results appear.
 
 ## 2. How to Add or Replace Portfolio Videos
 
